@@ -36,6 +36,21 @@ remains usable in visibly labeled deterministic fallback.
 No automatic emergency call, third-party contact, location sharing, or other
 external action occurs without explicit human approval.
 
+## How Codex and GPT-5.6 were used
+
+Codex was the engineering collaborator throughout Build Week, not an embedded
+user-facing runtime. In the primary build thread, GPT-5.6 helped inspect the
+inherited project, separate the Build Week scope, design the typed human
+situation and agency models, implement the dynamic agent runtime, harden retries
+and fallback attribution, build focused tests, verify the Vercel deployment,
+and audit the claims shown to judges.
+
+The human creator retained the product direction, safety boundaries, consent
+semantics, privacy rules, accessibility priorities, and final decisions about
+what NotAlone should and should not do. The hosted application currently uses
+trace-attributed `openai/gpt-oss-120b` through Groq or a clearly labeled
+deterministic fallback; it does not claim that GPT-5.6 is the production
+runtime.
 ## Run locally
 
 ### Backend
