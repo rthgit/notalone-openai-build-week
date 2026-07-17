@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.vercel/
+.dart_tool/
+build/
+.pytest_cache/
+__pycache__/
+*.pyc
+output/
+*.mp4
+*.webm
+*.wav
+*.m4a
+.flutter-plugins-dependencies
