@@ -14,6 +14,7 @@ claims, and adapts the plan when the person says, “This is too much.”
 - API health: https://backend-mu-rose-49.vercel.app/build-week/health
 - Track: **Apps for Your Life**
 - License: **MIT**
+- Primary Codex `/feedback` Session ID: `019f5d92-1d08-75d3-a69d-74a38baa13f3`
 
 ## What is included
 

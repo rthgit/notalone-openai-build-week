@@ -9,6 +9,7 @@
 - **Public demo:** `https://web-nine-wheat-83.vercel.app`
 - **YouTube video (<3 min):** add the final public YouTube URL in Devpost
 - **License:** MIT
+- **Primary Codex `/feedback` Session ID:** `019f5d92-1d08-75d3-a69d-74a38baa13f3`
 
 ## Short description
 

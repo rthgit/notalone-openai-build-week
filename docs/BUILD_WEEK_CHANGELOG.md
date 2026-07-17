@@ -262,19 +262,19 @@ Add one row for every meaningful Build Week change. Never backfill invented comm
 
 | Date (UTC) | Commit | Codex session / feedback ID | Files or feature | Verification | Status |
 |---|---|---|---|---|---|
-| 2026-07-13 | `8b70d0c` (initial snapshot) | not recorded | Baseline hashes, Build Week development record, Git initialized | Existing backend baseline: 142 tests passed | Baseline captured before implementation via SHA-256 manifest |
-| 2026-07-13 | `8b70d0c` | not recorded | Build Week namespace, GPT-5.6 structured client, Situation Model, Dynamic Swarm Architect, critic, Immediate Action Board | Backend milestone: 147 tests passed | Implemented |
-| 2026-07-13 | `8b70d0c` | not recorded | Person-centered Flutter default experience; drone, robot and vehicle absent from primary UI | `flutter analyze lib test`: clean; widget test passed | Implemented |
-| 2026-07-13 | `8b70d0c` | not recorded | Independent agent/subagent requests, dependency waves, concurrency, retry, hybrid fallback, execution trace, claim ledger | Build Week evaluations: 13 passed | Implemented |
-| 2026-07-13 | `8b70d0c` | not recorded | Full regression after independent runtime and safety invariants | Backend: 155 passed; Flutter analyze clean; widget test passed; web build passed | Verified |
-| 2026-07-13 | `536717b` | not recorded | Human Agency Contract, deterministic boundary invariants, Next Kindest Step, Living Plan adaptation API, human-first Flutter flow | Backend: 161 passed; Build Week evaluations: 18 passed; Flutter analyze clean; widget test passed; web build passed; visual responsive smoke check | Verified |
-| 2026-07-14 | final development snapshot | not recorded | Runtime reliability and claim audit: transient HTTP retry, bounded backoff, Groq concurrency limit, incomplete-response handling, request counts, safe diagnostics, trace-derived UI labels, Vercel/no-secret validation | Backend: 166 passed; focused Build Week: 24 passed; Vercel import and fallback endpoints passed; Flutter analyze clean; 1 widget test passed; web build passed | Verified locally; live model API not called |
+| 2026-07-13 | `8b70d0c` (initial snapshot) | `019f5d92-1d08-75d3-a69d-74a38baa13f3` | Baseline hashes, Build Week development record, Git initialized | Existing backend baseline: 142 tests passed | Baseline captured before implementation via SHA-256 manifest |
+| 2026-07-13 | `8b70d0c` | `019f5d92-1d08-75d3-a69d-74a38baa13f3` | Build Week namespace, GPT-5.6 structured client, Situation Model, Dynamic Swarm Architect, critic, Immediate Action Board | Backend milestone: 147 tests passed | Implemented |
+| 2026-07-13 | `8b70d0c` | `019f5d92-1d08-75d3-a69d-74a38baa13f3` | Person-centered Flutter default experience; drone, robot and vehicle absent from primary UI | `flutter analyze lib test`: clean; widget test passed | Implemented |
+| 2026-07-13 | `8b70d0c` | `019f5d92-1d08-75d3-a69d-74a38baa13f3` | Independent agent/subagent requests, dependency waves, concurrency, retry, hybrid fallback, execution trace, claim ledger | Build Week evaluations: 13 passed | Implemented |
+| 2026-07-13 | `8b70d0c` | `019f5d92-1d08-75d3-a69d-74a38baa13f3` | Full regression after independent runtime and safety invariants | Backend: 155 passed; Flutter analyze clean; widget test passed; web build passed | Verified |
+| 2026-07-13 | `536717b` | `019f5d92-1d08-75d3-a69d-74a38baa13f3` | Human Agency Contract, deterministic boundary invariants, Next Kindest Step, Living Plan adaptation API, human-first Flutter flow | Backend: 161 passed; Build Week evaluations: 18 passed; Flutter analyze clean; widget test passed; web build passed; visual responsive smoke check | Verified |
+| 2026-07-14 | final development snapshot | `019f5d92-1d08-75d3-a69d-74a38baa13f3` | Runtime reliability and claim audit: transient HTTP retry, bounded backoff, Groq concurrency limit, incomplete-response handling, request counts, safe diagnostics, trace-derived UI labels, Vercel/no-secret validation | Backend: 166 passed; focused Build Week: 24 passed; Vercel import and fallback endpoints passed; Flutter analyze clean; 1 widget test passed; web build passed | Verified locally; live model API not called |
 
 ## Required evidence before submission
 
 - [x] Identify or initialize the correct Git repository.
 - [x] Add an open-source project license.
-- [ ] Record the primary Codex `/feedback` Session ID.
+- [x] Record the primary Codex `/feedback` Session ID: `019f5d92-1d08-75d3-a69d-74a38baa13f3`.
 - [ ] Create a pre-extension baseline commit or immutable archive.
 - [ ] Commit each Build Week feature in reviewable increments.
 - [ ] Save trace-confirmed model request/response evidence with secrets and personal data removed.
